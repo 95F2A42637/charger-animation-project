@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #111;
+}
+
+.charger-container {
+  width: 100px;
+  height: 200px;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.charger {
+  width: 100%;
+  height: 0%;
+  background: linear-gradient(to top, #0f0, #0ff);
+  position: absolute;
+  bottom: 0;
+  animation: charging 2s infinite;
+}
+
+@keyframes charging {
+  0%, 100% { height: 0%; }
+  50% { height: 100%; }
+}
